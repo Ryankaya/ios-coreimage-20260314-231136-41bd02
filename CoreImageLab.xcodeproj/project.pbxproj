@@ -1,0 +1,354 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01CC745CAE9CEF1B359DF00E /* CoreImageFilterService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 011A0EA51241A93FDF5EB83E /* CoreImageFilterService.swift */; };
+		8FB53CECE5C080CE5F6A600C /* CoreImageLabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A81D4D8A02D0A491F8E5E70 /* CoreImageLabApp.swift */; };
+		945A3E07E0B83EFD35B0170F /* ImageFiltering.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BCF3978825AE22BB47ED19A /* ImageFiltering.swift */; };
+		984F80D9F5B780826A5041F8 /* FilterPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857F3203CB96EEECE7BE8145 /* FilterPreset.swift */; };
+		AB21EEFFE24E78EBE790EDCA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 997A81EB0118F058F6C9BA68 /* ContentView.swift */; };
+		B92D472CD2E4917A3BFB88FB /* ImageFilterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E370D22DE2B28C57F8AE7E1E /* ImageFilterViewModel.swift */; };
+		D67B68046074DD06B0BC6491 /* ImageFilterError.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C8072846AAA5FCB9B9E69F /* ImageFilterError.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		011A0EA51241A93FDF5EB83E /* CoreImageFilterService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreImageFilterService.swift; sourceTree = "<group>"; };
+		3BCF3978825AE22BB47ED19A /* ImageFiltering.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageFiltering.swift; sourceTree = "<group>"; };
+		6A81D4D8A02D0A491F8E5E70 /* CoreImageLabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreImageLabApp.swift; sourceTree = "<group>"; };
+		857F3203CB96EEECE7BE8145 /* FilterPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterPreset.swift; sourceTree = "<group>"; };
+		997A81EB0118F058F6C9BA68 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D8C8072846AAA5FCB9B9E69F /* ImageFilterError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageFilterError.swift; sourceTree = "<group>"; };
+		E370D22DE2B28C57F8AE7E1E /* ImageFilterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageFilterViewModel.swift; sourceTree = "<group>"; };
+		FD352A4B3BEACF96BA0A18B0 /* CoreImageLab.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CoreImageLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		3911B58B3F72B997E7B094B7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FD352A4B3BEACF96BA0A18B0 /* CoreImageLab.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		41A316F832BEC6D5A3742969 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				857F3203CB96EEECE7BE8145 /* FilterPreset.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6554C2042C4909A4B7338481 = {
+			isa = PBXGroup;
+			children = (
+				C5D67FBF624237801DA47998 /* Sources */,
+				3911B58B3F72B997E7B094B7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		851D01D01D78C0ECFB2009D2 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				E370D22DE2B28C57F8AE7E1E /* ImageFilterViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		BCFF36BC53FBEFA9A15B0FFB /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				011A0EA51241A93FDF5EB83E /* CoreImageFilterService.swift */,
+				D8C8072846AAA5FCB9B9E69F /* ImageFilterError.swift */,
+				3BCF3978825AE22BB47ED19A /* ImageFiltering.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		C5D67FBF624237801DA47998 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				CAD1D2DF05636AE1CCFB1DA5 /* App */,
+				41A316F832BEC6D5A3742969 /* Models */,
+				BCFF36BC53FBEFA9A15B0FFB /* Services */,
+				851D01D01D78C0ECFB2009D2 /* ViewModels */,
+				D5B03BF361F4CA803B555FCC /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		CAD1D2DF05636AE1CCFB1DA5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6A81D4D8A02D0A491F8E5E70 /* CoreImageLabApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D5B03BF361F4CA803B555FCC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				997A81EB0118F058F6C9BA68 /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		184F78DF2269925EB5110CDA /* CoreImageLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A35634889A2796E4B38B4CA /* Build configuration list for PBXNativeTarget "CoreImageLab" */;
+			buildPhases = (
+				45FEFEB1EA1547B7736220D7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CoreImageLab;
+			packageProductDependencies = (
+			);
+			productName = CoreImageLab;
+			productReference = FD352A4B3BEACF96BA0A18B0 /* CoreImageLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1FC28CA5E8CFCB639C38CD42 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 2B79BBEE041828F6CFABF266 /* Build configuration list for PBXProject "CoreImageLab" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6554C2042C4909A4B7338481;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				184F78DF2269925EB5110CDA /* CoreImageLab */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		45FEFEB1EA1547B7736220D7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB21EEFFE24E78EBE790EDCA /* ContentView.swift in Sources */,
+				01CC745CAE9CEF1B359DF00E /* CoreImageFilterService.swift in Sources */,
+				8FB53CECE5C080CE5F6A600C /* CoreImageLabApp.swift in Sources */,
+				984F80D9F5B780826A5041F8 /* FilterPreset.swift in Sources */,
+				D67B68046074DD06B0BC6491 /* ImageFilterError.swift in Sources */,
+				B92D472CD2E4917A3BFB88FB /* ImageFilterViewModel.swift in Sources */,
+				945A3E07E0B83EFD35B0170F /* ImageFiltering.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6A4DAB7E488C002EC24F0AEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		7D4DBF2AC8281B67C02A094D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Core Image Lab";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Select a photo to apply Core Image filters.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.coreimagelab;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		ABF8CBA66C0BCE95663BFE9F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Core Image Lab";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Select a photo to apply Core Image filters.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.coreimagelab;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ECF43E6AFDAA53FD194C7F0C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2B79BBEE041828F6CFABF266 /* Build configuration list for PBXProject "CoreImageLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ECF43E6AFDAA53FD194C7F0C /* Debug */,
+				6A4DAB7E488C002EC24F0AEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3A35634889A2796E4B38B4CA /* Build configuration list for PBXNativeTarget "CoreImageLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D4DBF2AC8281B67C02A094D /* Debug */,
+				ABF8CBA66C0BCE95663BFE9F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1FC28CA5E8CFCB639C38CD42 /* Project object */;
+}
